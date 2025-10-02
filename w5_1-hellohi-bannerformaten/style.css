@@ -1,0 +1,307 @@
+* {
+  margin: 0;
+  color: white;
+  font-weight: 100;
+  font-family: ftltlt;
+}
+
+body {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+@font-face {
+  font-family: ftltlt;
+  src: url(ftltlt-webfont.woff);
+}
+
+@font-face {
+  font-family: ftltlt;
+  src: url(ftltlt-webfont.woff2);
+}
+
+.banner-container-300x250 {
+  width: 300px;
+  height: 250px;
+  background-color: #000000;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  flex-wrap: wrap;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+  margin: 50px;
+}
+
+.three-lines {
+  width: 70px;
+  height: 8px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.three-lines div {
+  width: 20px;
+  height: 7px;
+}
+
+.line-one {
+  background-color: #9000ff;
+}
+
+.line-two {
+  background-color: #55559f;
+}
+
+.line-three {
+  background-color: #b0b0eb;
+}
+
+.banner-container-300x250 h1 {
+  font-size: 45px;
+}
+
+.banner-container-300x250 h2 {
+  font-size: 26px;
+}
+
+.banner-container-300x250 .sim-card img {
+  width: auto;
+  height: 100px;
+  margin-top: 40px;
+  rotate: -90deg;
+}
+
+.banner-container-300x250 .hallohi-logo {
+  margin-bottom: 10px;
+}
+
+.banner-container-300x250 .informations {
+  margin-bottom: 55px;
+}
+
+.banner-container-300x250 button{
+  background-color: transparent;
+  border: 1px solid #ffffff;
+  border-radius: 10px;
+  height: 40px;
+  width: 130px;
+  font-size: 15px;
+  position: relative;
+  right: 15px;
+  cursor: pointer;
+}
+
+.banner-container-300x250 .purple-element {
+  width: 300px;
+  height: 200px;
+  rotate: -10deg;
+  background-color: #5d5dda;
+  right: -60px;
+  bottom: -110px;
+  border-radius: 100%;
+  position: absolute;
+} 
+
+/* 300x600 */
+
+.banner-container-300x600 {
+  width: 300px;
+  height: 600px;
+  background-color: #000000;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column-reverse;
+  flex-wrap: wrap;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+  margin: 50px;
+}
+
+.banner-container-300x600 .sim-card img {
+  width: auto;
+  height: 150px;
+}
+
+.banner-container-300x600 .sim-card{
+  order: 1;
+}
+
+.banner-container-300x600 .hallohi-logo {
+  order: 2;
+}
+
+.banner-container-300x600 .informations {
+  margin-bottom: 155px;
+  font-size: 20px;
+  order: 1;
+}
+
+.banner-container-300x600 .ontdek-meer-button {
+  background-color: transparent;
+  border: 1px solid #ffffff;
+  border-radius: 10px;
+  height: 70px;
+  width: 260px;
+  font-size: 25px;
+  position: relative;
+  left: 20px;
+  bottom:50px;
+}
+
+.banner-container-300x600 .purple-element {
+  width: 500px;
+  height: 400px;
+  rotate: 20deg;
+  background-color: #5d5dda;
+  right: -110px;
+  bottom: -190px;
+  border-radius: 100%;
+  position: absolute;
+}
+
+.banner-container-300x600 h1 {
+  font-size: 60px;
+  font-weight: 100;
+}
+
+.banner-container-300x600 h2 {
+  font-size: 30px;
+}
+
+.banner-container-300x600 p {
+  font-size: 20px;
+}
+
+/* 970x250 */
+
+.banner-container-970x250 {
+  width: 970px;
+  height: 250px;
+  background-color: #000000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+  margin: 50px;
+}
+
+.banner-container-970x250 .sim-card img {
+  width: auto;
+  height: 160px;
+  margin-top: -50px;
+}
+
+.banner-container-970x250 .sim-card{
+  order: -1;
+  rotate: -90deg;
+  margin-left: -100px;
+}
+
+.banner-container-970x250 .hallohi-logo {
+  order: -1;
+  align-self: flex-start;
+}
+
+.banner-container-970x250 .informations {
+  margin-left: -200px;
+  font-size: 20px;
+  align-self: center;
+}
+
+button {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.banner-container-970x250 .ontdek-meer-button {
+  background-color: transparent;
+  border: 1px solid #ffffff;
+  border-radius: 10px;
+  height: 110px;
+  width: 150px;
+  padding: 35px;
+  font-size: 22px;
+  position: relative;
+  left: -30px;
+}
+
+.banner-container-970x250 .purple-element {
+  width: 500px;
+  height: 500px;
+  rotate: 20deg;
+  background-color: #5d5dda;
+  right: -230px;
+  bottom: -200px;
+  border-radius: 100%;
+  position: absolute;
+}
+
+.banner-container-970x250 h1 {
+  font-size: 80px;
+  font-weight: 100;
+  margin-bottom: 10px;
+}
+
+.banner-container-970x250 h2 {
+  font-size: 30px;
+  margin-bottom: 5px;
+}
+
+.banner-container-970x250 p {
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+.banner-container-970x250 .three-lines{
+  margin-bottom: 20px;
+}
+
+.banner-container-970x250 .three-lines div {
+  width: 20px;
+  height: 7px;
+}
+
+.banner-container-970x250 .line-one {
+  background-color: #9000ff;
+}
+
+.banner-container-970x250 .line-two {
+  background-color: #55559f;
+}
+
+.banner-container-970x250 .line-three {
+  background-color: #b0b0eb;
+}
+
+.banner-container-300x250 .purple-element,
+.banner-container-300x600 .purple-element,
+.banner-container-970x250 .purple-element {
+  z-index: 0;
+}
+
+.banner-container-300x250 *:not(.purple-element),
+.banner-container-300x600 *:not(.purple-element),
+.banner-container-970x250 *:not(.purple-element) {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes FromLeft {
+  from { transform: translateX(-100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+button {
+  animation: FromLeft 1s ease-out forwards;
+}
